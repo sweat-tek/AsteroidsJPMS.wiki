@@ -63,6 +63,7 @@ Add the _settings.xml_ file to one of the paths depending on your operating syst
         </snapshots>
       </repository>
     </repositories>
+  </profile>
 </profiles>
 
 <servers>
