@@ -76,3 +76,6 @@ Add the _settings.xml_ file to one of the paths depending on your operating syst
 
 </settings>
 ```
+
+## Maven error: Compilation error
+When you get a maven compilation error make sure to check your JAVA_HOME is set to a Java SDK that is Java 9 or above.
