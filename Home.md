@@ -33,7 +33,7 @@ Press _Generate token_ at the bottom of the page and copy the token for the next
 Add the _settings.xml_ file to one of the paths depending on your operating system:
 * Linux: `$HOME/.m2/settings.xml` or `/home/<username>/.m2/settings.xml`
 * Windows: `<main drive>:\Users\<username>\.m2\settings.xml`
-* MacOS: `/Users/.m2/settings.xml`
+* MacOS: `~/.m2/settings.xml` or `/Users/<username>/.m2/settings.xml`
 
 **Replace GITHUB USERNAME and GENERATED TOKEN with your credentials.**
 
